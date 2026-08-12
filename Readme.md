@@ -514,7 +514,7 @@ pip install -r requirements.txt
 Run all Behave scenarios:
 
 ```bash
-behave
+python run_all_features.py
 ```
 
 Run a specific feature:
@@ -588,6 +588,7 @@ The framework follows good automation coding practices:
 * Reusable methods
 * Centralized locators
 * Explicit waits
+* EXCEL data management
 * JSON-based test data management
 * Exception handling
 * Meaningful naming conventions

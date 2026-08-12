@@ -190,7 +190,7 @@ Validate login functionality using multiple sets of credentials.
 
 ### Description
 
-* Read username and password from external JSON test data.
+* Read username and password from external EXCEL test data.
 * Attempt login with valid credentials.
 * Attempt login with invalid credentials.
 * Validate the login result.
@@ -268,7 +268,7 @@ Each expected menu item should be visible and clickable after successful login.
 
 ### Scenario
 
-Create a new user and validate login using the newly created credentials.
+Create a new user and store in JSON and validate login using the newly created credentials.
 
 ### Description
 
@@ -291,7 +291,7 @@ The new user should be created successfully and should be able to log in.
 
 ### Scenario
 
-Verify that the newly created user appears in the Admin user list.
+Verify that the newly created user appears in the Admin user list from JSON.
 
 ### Description
 
